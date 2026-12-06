@@ -1,0 +1,37 @@
+test_C01 (test_reconciliation.Cases.test_C01) ... ok
+test_C02 (test_reconciliation.Cases.test_C02) ... ok
+test_C03 (test_reconciliation.Cases.test_C03) ... ok
+test_C04 (test_reconciliation.Cases.test_C04) ... ok
+test_C05 (test_reconciliation.Cases.test_C05) ... ok
+test_C06 (test_reconciliation.Cases.test_C06) ... ok
+test_C07 (test_reconciliation.Cases.test_C07) ... ok
+test_C08 (test_reconciliation.Cases.test_C08) ... ok
+test_C09 (test_reconciliation.Cases.test_C09) ... ok
+test_C10 (test_reconciliation.Cases.test_C10) ... ok
+test_C11 (test_reconciliation.Cases.test_C11) ... ok
+test_C12 (test_reconciliation.Cases.test_C12) ... ok
+test_C13 (test_reconciliation.Cases.test_C13) ... ok
+test_C14 (test_reconciliation.Cases.test_C14) ... ok
+test_C15 (test_reconciliation.Cases.test_C15) ... ok
+test_C16 (test_reconciliation.Cases.test_C16) ... ok
+test_C17 (test_reconciliation.Cases.test_C17) ... ok
+test_C18 (test_reconciliation.Cases.test_C18) ... ok
+test_C19 (test_reconciliation.Cases.test_C19) ... ok
+test_C20 (test_reconciliation.Cases.test_C20) ... ok
+test_C21 (test_reconciliation.Cases.test_C21) ... ok
+test_C22 (test_reconciliation.Cases.test_C22) ... ok
+test_C23 (test_reconciliation.Cases.test_C23) ... ok
+test_C24 (test_reconciliation.Cases.test_C24) ... ok
+test_ambiguous (test_reconciliation.Cases.test_ambiguous) ... ok
+test_bad_date (test_reconciliation.Cases.test_bad_date) ... ok
+test_collision (test_reconciliation.Cases.test_collision) ... ok
+test_duplicate_role (test_reconciliation.Cases.test_duplicate_role) ... ok
+test_future_only (test_reconciliation.Cases.test_future_only) ... ok
+test_layout (test_reconciliation.Cases.test_layout) ... ok
+test_reference (test_reconciliation.Cases.test_reference) ... ok
+test_threshold (test_reconciliation.Cases.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.662s
+
+OK
